@@ -69,9 +69,9 @@
   };
 </script>
 
-<header class={"sticky z-[2] top-0 duration-200 px-4 flex items-center justify-between border-b border-solid " + (y > 0 && !isOpen ? " py-4 bg-blue-300 dark:bg-slate-950 border-gray-800 dark:border-violet-950" : " py-6 bg-transparent border-transparent")}>
+<header class={"sticky z-[2] top-0 duration-200 flex items-center justify-between border-b border-solid " + (y > 0 && !isOpen ? " py-4 bg-blue-300 dark:bg-slate-950 border-gray-800 dark:border-violet-950" : " py-6 bg-transparent border-transparent")}>
 
-  <div class="flex items-center justify-between w-full">
+  <div class="flex items-center justify-between w-full max-w-[1400px] mx-auto px-4">
     <h1 bind:this={logo} class="font-medium z-[3] select-none" id="logo" aria-label="Logo: Elena Shatalova">
       <b class="font-bold poppins">Elena</b> Shatalova
     </h1>
