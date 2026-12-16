@@ -15,7 +15,7 @@
     "vite"
   ],
   "engines": {
-    "node": ">=14.0.0"
+    "node": "22.x"
   },
   "scripts": {
     "dev": "vite dev",
